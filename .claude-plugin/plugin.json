@@ -1,0 +1,23 @@
+{
+  "name": "homezero",
+  "version": "1.0.0",
+  "description": "Search and read your HomeZero place boards, dated local housing research, private home notes, My home and My story, and research local housing markets using HomeZero evidence standards.",
+  "author": {
+    "name": "PKAI LLC",
+    "email": "hello@homezero.md",
+    "url": "https://homezero.md"
+  },
+  "homepage": "https://homezero.md",
+  "privacyPolicyUrl": "https://homezero.md/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/peteknowsai/homezero-plugin",
+  "license": "MIT",
+  "keywords": [
+    "homezero",
+    "housing",
+    "real-estate",
+    "neighborhood-research",
+    "local-market",
+    "boards"
+  ]
+}

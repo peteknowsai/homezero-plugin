@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "homezero": {
+      "type": "http",
+      "url": "https://homezero.md/mcp"
+    }
+  }
+}

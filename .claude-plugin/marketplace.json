@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "homezero-plugin",
+  "owner": {
+    "name": "PKAI LLC",
+    "email": "hello@homezero.md"
+  },
+  "metadata": {
+    "description": "Official HomeZero plugin for Claude and Claude Code with read-only board access and housing-market research and home-comparison skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "homezero",
+      "description": "Search and read your HomeZero place boards, dated local housing research, private home notes, My home and My story, and research local housing markets using HomeZero evidence standards.",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
