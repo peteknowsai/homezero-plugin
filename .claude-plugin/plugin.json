@@ -1,5 +1,6 @@
 {
   "name": "homezero",
+  "displayName": "HomeZero",
   "version": "1.0.0",
   "description": "Search and read your HomeZero place boards, dated local housing research, private home notes, My home and My story, and research local housing markets using HomeZero evidence standards.",
   "author": {
@@ -8,7 +9,10 @@
     "url": "https://homezero.md"
   },
   "homepage": "https://homezero.md",
+  "documentationUrl": "https://homezero.md/support",
+  "supportUrl": "https://homezero.md/support",
   "privacyPolicyUrl": "https://homezero.md/privacy",
+  "termsOfServiceUrl": "https://homezero.md/terms",
   "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/peteknowsai/homezero-plugin",
   "license": "MIT",
