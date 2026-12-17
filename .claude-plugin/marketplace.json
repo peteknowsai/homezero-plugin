@@ -7,13 +7,13 @@
   },
   "metadata": {
     "description": "Official HomeZero plugin for Claude and Claude Code with read-only board access and housing-market research and home-comparison skills.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "homezero",
       "description": "Search and read your HomeZero place boards, dated local housing research, private home notes, My home and My story, and research local housing markets using HomeZero evidence standards.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": "./"
     }
   ]

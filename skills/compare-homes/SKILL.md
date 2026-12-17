@@ -11,12 +11,12 @@ Help the member make a decision they can explain by combining their own private 
 
 1. **Gather the member's context and candidate boards.**
    - Call the HomeZero MCP server's `list_boards` tool to locate `My story` (`kind: "my-story"`), `My home` (`kind: "my-home"`), relevant private home boards (`kind: "home"`), and the parent shared place boards (`kind: "place"`).
-   - If the HomeZero MCP tools are missing or ask for sign-in, tell the user to connect HomeZero first (for example, run `/mcp` in Claude Code or connect HomeZero in Connectors) rather than guessing their saved notes or goals.
+   - If the HomeZero MCP tools are missing or ask for sign-in, tell the user to connect HomeZero in Claude Connectors first rather than guessing their saved notes or goals.
    - Call the HomeZero server's `read_board` tool on `My story` and `My home` (when present) to read what the member actually prioritized: roles, constraints, budget, timeline, and open concerns.
    - Call `read_board` and `read_tile` on each candidate home board and `search_board` on its parent place board for neighborhood, tax, school, or market context.
 2. **Separate three kinds of information clearly.**
    - **Your goals and notes:** What the member wrote in `My story`, `My home`, or private home boards (quote or summarize faithfully without extrapolating).
-   - **Dated evidence:** Verified tiles and research pages from place or property boards, always paired with their observation dates and `homezero.md` links.
+   - **Dated evidence:** Verified tiles and research pages from place or property boards, always paired with their observation dates and source links.
    - **Gaps to verify:** Missing inspection details, unverified boundaries, unknown carrying costs, or open questions that could change the decision.
 3. **Build a decision-focused comparison.**
    - Score or compare each candidate directly against the member's stated criteria from `My story` (not a generic checklist).

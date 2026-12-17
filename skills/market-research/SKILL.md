@@ -10,7 +10,7 @@ Produce housing-market research that a buyer, seller, homeowner, or advisor can 
 ## Step 1: Check existing HomeZero evidence first
 
 Before gathering outside data, call the HomeZero MCP server's `list_boards` tool to see if the member already has a HomeZero place board for that town, county, or region.
-- If the HomeZero MCP tools are missing or ask for sign-in, tell the user to connect HomeZero first (for example, run `/mcp` in Claude Code or connect HomeZero in Connectors) so you can check their boards before researching outside sources.
+- If the HomeZero MCP tools are missing or ask for sign-in, tell the user to connect HomeZero in Claude Connectors first so you can check their boards before researching outside sources.
 - If a board exists, call the HomeZero server's `search_board` and `read_board` tools (following `morePages` paths when relevant) to check what has already been verified, when it was checked, and what questions remain open.
 - Build on existing dated observations rather than contradicting or silently overwriting them. When newer data differs from an older HomeZero observation, show both dates side by side.
 
@@ -45,10 +45,10 @@ When presenting research or drafting a note meant for a HomeZero place board, or
 - <What this sample cannot establish, conflicting sources, or what still needs verification.>
 
 ## Sources
-- <Source label> · YYYY-MM-DD · https://example.com/source
+- <Source label> · YYYY-MM-DD · <source link>
 ```
 
 - Put verified, sourced findings under the main answer and unresolved questions explicitly under **Caveats and open questions** (matching HomeZero's `wiki/` and `yearnings/` separation).
 - Return the drafted brief directly in your reply, or write it to disk only at a path the user names (never leave drafts in temporary folders).
 - If a question cannot be answered from verified sources, say so directly rather than estimating or inferring a zero count.
-- Remind the user that v1 of the HomeZero connector is read-only; drafted notes can be reviewed and saved at https://homezero.md.
+- Remind the user that v1 of the HomeZero connector is read-only; drafted notes can be reviewed and saved on the HomeZero website.
